@@ -1,9 +1,12 @@
+import pandas as pd
+from sklearn.ensemble import RandomForestRegressor
 
+model = RandomForestRegressor(
+    n_estimators=100,
+    random_state=42,
+    n_jobs=-1
+)
 
-print('--- Opening "example.txt" in read mode (r) ---')
-with open('example.txt', 'r') as file:
-    content = file.read()
-    print(f"Content of example.txt:\n{content}")
-print("File 'example.txt' successfully read and closed.")
-
-
+print("Python and packages are working!")
+print("Your untrained model:")
+print(model)
