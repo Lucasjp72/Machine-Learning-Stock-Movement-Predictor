@@ -1,5 +1,6 @@
 import pandas as pd
 from sklearn.ensemble import RandomForestRegressor
+from sklearn.model_selection import ParameterGrid
 
 model = RandomForestRegressor(
     n_estimators=100,
